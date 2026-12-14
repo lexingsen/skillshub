@@ -1,0 +1,21 @@
+[package]
+name = "hub-core"
+description = "Scanning, topology and health checks for local agent skills"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+readme = "../../README.md"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+walkdir = "2"
+glob = "0.3"
+ureq = "2"
+toml = "0.8"
+rusqlite = { version = "0.32", features = ["bundled"] }

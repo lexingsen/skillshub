@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = ["crates/hub-core", "crates/hub-cli", "crates/hub-server"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/lexingsen/skillshub"
+homepage = "https://github.com/lexingsen/skillshub"
+authors = ["skill-hub contributors"]
+rust-version = "1.75"

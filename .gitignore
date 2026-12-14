@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.superpowers/
+.hub-agents-cache/
+target/
+node_modules/
+dist/
+.playwright-mcp/
+prd/*.png
+prd/
+docs/superpowers/
